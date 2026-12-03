@@ -1,0 +1,15 @@
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\bin\Debug\net8.0-windows\Bai1_DeviceManager.exe
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\bin\Debug\net8.0-windows\Bai1_DeviceManager.deps.json
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\bin\Debug\net8.0-windows\Bai1_DeviceManager.runtimeconfig.json
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\bin\Debug\net8.0-windows\Bai1_DeviceManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\bin\Debug\net8.0-windows\Bai1_DeviceManager.pdb
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_DeviceManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_DeviceManager.AssemblyInfoInputs.cache
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_DeviceManager.AssemblyInfo.cs
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_DeviceManager.csproj.CoreCompileInputs.cache
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_DeviceManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\refint\Bai1_DeviceManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_DeviceManager.pdb
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_DeviceManager.genruntimeconfig.cache
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\ref\Bai1_DeviceManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai1_DeviceManager\obj\Debug\net8.0-windows\Bai1_Dev.D5AC2B64.Up2Date

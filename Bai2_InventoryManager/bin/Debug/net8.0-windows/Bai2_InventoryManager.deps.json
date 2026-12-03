@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Bai2_InventoryManager/1.0.0": {
+        "runtime": {
+          "Bai2_InventoryManager.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Bai2_InventoryManager/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

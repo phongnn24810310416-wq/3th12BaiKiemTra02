@@ -1,0 +1,15 @@
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\bin\Debug\net8.0-windows\Bai2_InventoryManager.exe
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\bin\Debug\net8.0-windows\Bai2_InventoryManager.deps.json
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\bin\Debug\net8.0-windows\Bai2_InventoryManager.runtimeconfig.json
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\bin\Debug\net8.0-windows\Bai2_InventoryManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\bin\Debug\net8.0-windows\Bai2_InventoryManager.pdb
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_InventoryManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_InventoryManager.AssemblyInfoInputs.cache
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_InventoryManager.AssemblyInfo.cs
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_InventoryManager.csproj.CoreCompileInputs.cache
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_InventoryManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\refint\Bai2_InventoryManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_InventoryManager.pdb
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_InventoryManager.genruntimeconfig.cache
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\ref\Bai2_InventoryManager.dll
+C:\Users\anhva\Downloads\WinForms_BaiTap\WinForms_BaiTap\Bai2_InventoryManager\obj\Debug\net8.0-windows\Bai2_Inv.464493BE.Up2Date
